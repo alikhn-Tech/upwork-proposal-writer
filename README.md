@@ -12,7 +12,7 @@
 git clone https://github.com/alikhn-Tech/upwork-proposal-writer.git && mkdir -p ~/.claude/skills && cp -r upwork-proposal-writer/skills/* ~/.claude/skills/
 ```
 
-Then open Claude Code and ask: "Write an Upwork proposal for this job: <paste job post>"
+Then open Claude Code and ask: "Write an Upwork proposal for this job: [paste job post]"
 
 **Who it's for:** Freelancers and small agencies who send a lot of proposals and want every one tailored and honest.
 
@@ -53,11 +53,11 @@ On Windows, copy each folder inside `skills/` into `%USERPROFILE%\.claude\skills
 ### Set up
 
 - Copy `freelancer-profile.example.md` to `freelancer-profile.md` in your project and fill it in. The skills read it so they never guess facts about you.
-- Pairs well with contract-legal-review-gate and cv-tailoring-agent.
+- Pairs well with freelance-contract-review and resume-tailor.
 
 ## Example prompts
 
-- "Write an Upwork proposal for this job: <paste job post>"
+- "Write an Upwork proposal for this job: [paste job post]"
 - "Draft a contract for a 3-week n8n automation project, fixed price, 2 revisions"
 - "Run the supervisor and bug detector on this proposal"
 
